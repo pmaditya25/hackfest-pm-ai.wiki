@@ -83,7 +83,7 @@
     </table>
     <h2>Impact</h2>
     <p>
-       ProductOS brings AI into the product development lifecycle — turning scattered early thinking into structured work teams can review, build and improve. The need of visiting multiple platform for eachh phase is eliminated.
+       ProductOS brings AI into the product development lifecycle — turning scattered early thinking into structured work teams that can review, build and improve. The need of visiting multiple platform for eachh phase is eliminated.
     </p>
 </body>
 </html>
